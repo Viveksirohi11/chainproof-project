@@ -1,4 +1,4 @@
-# ChainProof
+# ChainProof system 
 
 ChainProof is a blockchain-based project designed to provide transparent and verifiable digital records.
 
